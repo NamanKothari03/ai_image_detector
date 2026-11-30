@@ -1,0 +1,37 @@
+RESULT SUMMARY
+==============
+Classes: ['REAL', 'FAKE']   train=10000  test=4000  image size=32
+
+Accuracy of every feature set / classifier (test set):
+Model     Logistic Regression  Random Forest  SVM (RBF)
+Features                                               
+DCT                     0.862          0.851      0.870
+FFT                     0.769          0.778      0.773
+FFT+DCT                 0.866          0.856      0.882
+
+BEST: SVM (RBF) on FFT+DCT features -> accuracy 0.882, F1 0.883, ROC-AUC 0.949
+
+Robustness (accuracy of the best model per feature set after each attack):
+Features                     DCT    FFT  FFT+DCT
+Attack           Strength                       
+Crop + resize    0.10      0.799  0.500    0.705
+                 0.20      0.701  0.481    0.662
+Gaussian blur    0.50      0.805  0.510    0.726
+                 1.00      0.543  0.504    0.500
+                 1.50      0.530  0.521    0.512
+Gaussian noise   2.00      0.648  0.768    0.639
+                 5.00      0.535  0.659    0.546
+                 10.00     0.524  0.525    0.525
+JPEG compression 50.00     0.785  0.614    0.770
+                 70.00     0.856  0.760    0.868
+                 80.00     0.839  0.716    0.846
+                 90.00     0.848  0.760    0.860
+                 95.00     0.858  0.763    0.859
+Median filter    3.00      0.569  0.607    0.595
+                 5.00      0.553  0.552    0.558
+Resize (down-up) 0.50      0.570  0.496    0.517
+                 0.75      0.600  0.481    0.511
+                 0.90      0.592  0.482    0.527
+
+Hardest attack: Resize (down-up) (scale factor = 0.75) -> accuracy fell to 0.481 for FFT features.
+Total run time: 371 s

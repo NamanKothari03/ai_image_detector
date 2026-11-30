@@ -1,0 +1,15 @@
+{
+  "classes": [
+    "REAL",
+    "FAKE"
+  ],
+  "best": {
+    "Features": "FFT+DCT",
+    "Model": "SVM (RBF)",
+    "Accuracy": 0.8825,
+    "Precision": 0.8817365269461078,
+    "Recall": 0.8835,
+    "F1": 0.8826173826173827,
+    "ROC-AUC": 0.94901775
+  }
+}

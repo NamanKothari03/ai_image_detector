@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+pillow
+matplotlib
+pandas
+joblib
+scikit-image
+kagglehub

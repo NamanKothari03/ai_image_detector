@@ -1,0 +1,55 @@
+Attack,Strength,Features,Model,Accuracy,ROC-AUC
+JPEG compression,95.0000,FFT,Random Forest,0.7630,0.8392
+JPEG compression,95.0000,DCT,SVM (RBF),0.8580,0.9356
+JPEG compression,95.0000,FFT+DCT,SVM (RBF),0.8590,0.9413
+JPEG compression,90.0000,FFT,Random Forest,0.7600,0.8234
+JPEG compression,90.0000,DCT,SVM (RBF),0.8480,0.9300
+JPEG compression,90.0000,FFT+DCT,SVM (RBF),0.8600,0.9369
+JPEG compression,80.0000,FFT,Random Forest,0.7160,0.8222
+JPEG compression,80.0000,DCT,SVM (RBF),0.8390,0.9363
+JPEG compression,80.0000,FFT+DCT,SVM (RBF),0.8460,0.9413
+JPEG compression,70.0000,FFT,Random Forest,0.7600,0.8389
+JPEG compression,70.0000,DCT,SVM (RBF),0.8560,0.9369
+JPEG compression,70.0000,FFT+DCT,SVM (RBF),0.8680,0.9417
+JPEG compression,50.0000,FFT,Random Forest,0.6140,0.7250
+JPEG compression,50.0000,DCT,SVM (RBF),0.7850,0.8712
+JPEG compression,50.0000,FFT+DCT,SVM (RBF),0.7700,0.8720
+Resize (down-up),0.9000,FFT,Random Forest,0.4820,0.4542
+Resize (down-up),0.9000,DCT,SVM (RBF),0.5920,0.7351
+Resize (down-up),0.9000,FFT+DCT,SVM (RBF),0.5270,0.7089
+Resize (down-up),0.7500,FFT,Random Forest,0.4810,0.4203
+Resize (down-up),0.7500,DCT,SVM (RBF),0.6000,0.6807
+Resize (down-up),0.7500,FFT+DCT,SVM (RBF),0.5110,0.6366
+Resize (down-up),0.5000,FFT,Random Forest,0.4960,0.4882
+Resize (down-up),0.5000,DCT,SVM (RBF),0.5700,0.5966
+Resize (down-up),0.5000,FFT+DCT,SVM (RBF),0.5170,0.5494
+Gaussian blur,0.5000,FFT,Random Forest,0.5100,0.7119
+Gaussian blur,0.5000,DCT,SVM (RBF),0.8050,0.9031
+Gaussian blur,0.5000,FFT+DCT,SVM (RBF),0.7260,0.8911
+Gaussian blur,1.0000,FFT,Random Forest,0.5040,0.4783
+Gaussian blur,1.0000,DCT,SVM (RBF),0.5430,0.6115
+Gaussian blur,1.0000,FFT+DCT,SVM (RBF),0.5000,0.5394
+Gaussian blur,1.5000,FFT,Random Forest,0.5210,0.5273
+Gaussian blur,1.5000,DCT,SVM (RBF),0.5300,0.5505
+Gaussian blur,1.5000,FFT+DCT,SVM (RBF),0.5120,0.5285
+Gaussian noise,2.0000,FFT,Random Forest,0.7680,0.8335
+Gaussian noise,2.0000,DCT,SVM (RBF),0.6480,0.7901
+Gaussian noise,2.0000,FFT+DCT,SVM (RBF),0.6390,0.8011
+Gaussian noise,5.0000,FFT,Random Forest,0.6590,0.7985
+Gaussian noise,5.0000,DCT,SVM (RBF),0.5350,0.6109
+Gaussian noise,5.0000,FFT+DCT,SVM (RBF),0.5460,0.6223
+Gaussian noise,10.0000,FFT,Random Forest,0.5250,0.6254
+Gaussian noise,10.0000,DCT,SVM (RBF),0.5240,0.4204
+Gaussian noise,10.0000,FFT+DCT,SVM (RBF),0.5250,0.4658
+Median filter,3.0000,FFT,Random Forest,0.6070,0.6552
+Median filter,3.0000,DCT,SVM (RBF),0.5690,0.6803
+Median filter,3.0000,FFT+DCT,SVM (RBF),0.5950,0.6843
+Median filter,5.0000,FFT,Random Forest,0.5520,0.5805
+Median filter,5.0000,DCT,SVM (RBF),0.5530,0.5876
+Median filter,5.0000,FFT+DCT,SVM (RBF),0.5580,0.6147
+Crop + resize,0.1000,FFT,Random Forest,0.5000,0.6695
+Crop + resize,0.1000,DCT,SVM (RBF),0.7990,0.8876
+Crop + resize,0.1000,FFT+DCT,SVM (RBF),0.7050,0.8644
+Crop + resize,0.2000,FFT,Random Forest,0.4810,0.5616
+Crop + resize,0.2000,DCT,SVM (RBF),0.7010,0.7793
+Crop + resize,0.2000,FFT+DCT,SVM (RBF),0.6620,0.7579
